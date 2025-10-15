@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.menu {
+  background-color: gold;
+  width: 100%;
+  height: 90px;
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+}
+.menu li {
+  list-style: none;
+  font-size: 18px;
+  font-family: "Times New Roman", Times, serif;
+  font-style: Bold;
+  font-weight: 400;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: black;
+}
+
+.menu li a:hover {
+  color: skyblue;
+}
+
+.main {
+  height: 500px;
+  margin: 50px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 50px;
+}
+.img_div {
+  height: 600px;
+  width: 800px;
+}
+.text_div {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+}
+.img_div img {
+  width: 600px;
+  height: 600px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+.text_div button {
+  padding: 40x;
+  height: 20px;
+  color: black;
+  border: none;
+  background-color: gold;
+  border-radius: 20px;
+}
+.text_div h1 {
+  font: size 30px;
+  font-weight: bold;
+  font-style: bold;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  text-transform: capitalize;
+}
+.text_div p {
+  font: size 10px;
+  font-weight: 400px;
+  font-style: italic;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: blue;
+}
+.boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-around;
+  margin: 0px auto;
+}
+
+.box {
+  border: 10px solid gold;
+  color: black;
+  margin: 5px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 40px;
+  box-shadow: 0 5px 8px black;
+  padding: 40px 0;
+  min-width: 100px;
+  text-align: center;
+}
+.heading {
+  color: rgb(0, 0, 0);
+  background-color: gold;
+  height: 10px;
+  margin: 10px;
+  padding: 30px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+
+.heading_1 {
+  color: gold;
+  background-color: gold;
+  height: 10px;
+  margin: 10px;
+  padding: 30px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+
+.Service {
+  margin-bottom: 100px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  padding: 20px;
+  margin: 20px;
+}
+
+.card {
+  width: 400px;
+  height: 400px;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  object-fit: fill;
+  display: flex;
+  justify-self: flex-end;
+  flex-direction: column;
+}
+
+button {
+  background-color: gold;
+  border-radius: 10px;
+  padding: 15px 25px;
+  border: none;
+  color: aliceblue;
+  font-style: italic;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin: 10px;
+}
+.contact_container {
+  width: 50%;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 10px;
+}
+.contact_img {
+  height: 400px;
+  width: 150%;
+  border: 2px solid gold;
+}
+.contact_img img {
+  object-fit: contain;
+  width: 100%;
+  height: 400px;
+}
+.forms form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  padding: 10px;
+}
+
+.forms from input,
+textarea {
+  padding: 10px;
+  width: 50px;
+  border: 2px solid gold;
+  font-style: italic;
+  border-radius: 10px;
+}
+
+.submit_button {
+  padding: 20px;
+  background-color: gold;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  font-style: italic;
+}
+
+.footer {
+  background-color: gold;
+  display: flex;
+  justify-content: space-around;
+  gap: 300px;
+  white-space-collapse: collapse;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.foote_div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.footer p {
+  font-style: italic;
+  font-weight: bold;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  gap: 20px;
+}
